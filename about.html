@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us – Dedonic Gadgets</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+      <span class="logo-text">Dedonic <span>Gadgets</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-btn cart-btn" onclick="window.location='cart.html'">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg"></div>
+    <div class="page-hero-content">
+      <h1>About <span class="gradient-text">Us</span></h1>
+      <p>The story behind Uganda's most exciting gadget store.</p>
+      <div class="breadcrumb"><a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>About</span></div>
+    </div>
+    <div class="page-hero-floats">
+      <div class="ph-float ph-f1"><i class="fas fa-heart"></i></div>
+      <div class="ph-float ph-f2"><i class="fas fa-star"></i></div>
+      <div class="ph-float ph-f3"><i class="fas fa-bolt"></i></div>
+      <div class="ph-float ph-f4"><i class="fas fa-flag"></i></div>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="section story-section">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-visual">
+          <div class="story-img-wrap">
+            <div class="story-floating-card card-top"><i class="fas fa-bolt"></i> Founded 2018</div>
+            <div class="story-floating-card card-bottom"><i class="fas fa-users"></i> 10,000+ Happy Customers</div>
+            <div class="story-img-bg"></div>
+            <div class="story-img-inner">
+              <div class="about-icon-grid">
+                <div class="about-icon-item"><i class="fas fa-mobile-alt"></i></div>
+                <div class="about-icon-item"><i class="fas fa-laptop"></i></div>
+                <div class="about-icon-item"><i class="fas fa-headphones"></i></div>
+                <div class="about-icon-item"><i class="fas fa-clock"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="story-content">
+          <div class="section-tag">Our Story</div>
+          <h2>Born in Kampala, <span class="gradient-text">Built for Uganda</span></h2>
+          <p>Dedonic Gadgets was founded in 2018 with one simple belief: every Ugandan deserves access to genuine, world-class technology at honest prices. What started as a small shop on Kampala Road has grown into one of Uganda's most trusted tech destinations.</p>
+          <p>We noticed that many Ugandans were being sold counterfeit devices or overpriced products with no after-sales support. We set out to change that — building a store where authenticity, transparency, and customer care come first.</p>
+          <p>Today, we serve customers across Kampala, Entebbe, Jinja, Mbarara, Gulu, and beyond — delivering genuine gadgets with same-day delivery in Kampala and fast nationwide shipping.</p>
+          <div class="story-values">
+            <div class="value-item"><i class="fas fa-check-circle"></i> Authenticity First</div>
+            <div class="value-item"><i class="fas fa-check-circle"></i> Community Focused</div>
+            <div class="value-item"><i class="fas fa-check-circle"></i> Transparent Pricing</div>
+            <div class="value-item"><i class="fas fa-check-circle"></i> Ugandan Owned</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="about-stats-section">
+    <div class="stats-bg"></div>
+    <div class="container">
+      <div class="about-stats-grid">
+        <div class="about-stat">
+          <div class="stat-num" data-count="10000">0</div>
+          <div class="stat-label">Happy Customers</div>
+          <i class="fas fa-users stat-icon"></i>
+        </div>
+        <div class="about-stat">
+          <div class="stat-num" data-count="500">0</div>
+          <div class="stat-label">Products Available</div>
+          <i class="fas fa-box stat-icon"></i>
+        </div>
+        <div class="about-stat">
+          <div class="stat-num" data-count="6">0</div>
+          <div class="stat-label">Years in Business</div>
+          <i class="fas fa-calendar stat-icon"></i>
+        </div>
+        <div class="about-stat">
+          <div class="stat-num" data-count="20">0</div>
+          <div class="stat-label">Cities Served</div>
+          <i class="fas fa-map-marker-alt stat-icon"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section team-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">The People</div>
+        <h2>Meet the <span class="gradient-text">Team</span></h2>
+        <p>Passionate tech lovers committed to serving Uganda.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar"><span>DK</span></div>
+          <div class="team-glow"></div>
+          <h3>David Kasozi</h3>
+          <span>Founder & CEO</span>
+          <p>Tech visionary who started Dedonic from a single laptop in 2018.</p>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><span>FM</span></div>
+          <div class="team-glow"></div>
+          <h3>Faith Mutesi</h3>
+          <span>Head of Operations</span>
+          <p>Keeps the wheels turning — from procurement to last-mile delivery.</p>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><span>BO</span></div>
+          <div class="team-glow"></div>
+          <h3>Brian Ochieng</h3>
+          <span>Tech Support Lead</span>
+          <p>Your go-to expert for all things technical. Always on WhatsApp.</p>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><span>AN</span></div>
+          <div class="team-glow"></div>
+          <h3>Aisha Nakato</h3>
+          <span>Customer Experience</span>
+          <p>Ensures every customer leaves with a smile, online or in-store.</p>
+          <div class="team-social">
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION & VISION -->
+  <section class="section mv-section">
+    <div class="container">
+      <div class="mv-grid">
+        <div class="mv-card mission">
+          <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>Our Mission</h3>
+          <p>To make genuine, world-class technology accessible to every Ugandan — with transparent pricing, honest service, and reliable delivery across the country.</p>
+        </div>
+        <div class="mv-card vision">
+          <div class="mv-icon"><i class="fas fa-eye"></i></div>
+          <h3>Our Vision</h3>
+          <p>To become East Africa's most trusted gadget store — a name synonymous with authenticity, innovation, and exceptional customer experience.</p>
+        </div>
+        <div class="mv-card values">
+          <div class="mv-icon"><i class="fas fa-heart"></i></div>
+          <h3>Our Values</h3>
+          <p>Integrity in every transaction. Genuine products. Community investment. And a relentless commitment to making technology work for Ugandans.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="about-cta">
+    <div class="about-cta-inner">
+      <h2>Ready to Experience the <span class="gradient-text">Dedonic Difference?</span></h2>
+      <p>Browse our full catalogue or get in touch with our team today.</p>
+      <div class="cta-buttons">
+        <a href="products.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn-ghost">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+          <span>Dedonic <strong>Gadgets</strong></span>
+        </div>
+        <p>Uganda's most unique gadget destination.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Find Us</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Kampala Road, Kampala, Uganda</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+256 700 123 456</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Dedonic Gadgets. All rights reserved. | Kampala, Uganda 🇺🇬</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/256700123456" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dedonic Gadgets – Uganda's Premier Tech Store</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">D</div>
+      <div class="preloader-text">Dedonic Gadgets</div>
+      <div class="preloader-bar"><div class="preloader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+      <span class="logo-text">Dedonic <span>Gadgets</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-btn search-btn" onclick="toggleSearch()" aria-label="Search"><i class="fas fa-search"></i></button>
+      <button class="nav-btn cart-btn" onclick="window.location='cart.html'" aria-label="Cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SEARCH -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-box">
+      <input type="text" placeholder="Search phones, laptops, accessories..." id="searchInput"/>
+      <button onclick="toggleSearch()"><i class="fas fa-times"></i></button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-map-marker-alt"></i> Kampala, Uganda</div>
+      <h1 class="hero-title">
+        Uganda's Most<br/>
+        <span class="gradient-text">Trusted</span> Gadget<br/>
+        Store
+      </h1>
+      <p class="hero-sub">Genuine phones, laptops, earbuds and accessories. Delivered same-day across Kampala and nationwide.</p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="contact.html" class="btn-ghost"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>500+</span><p>Products</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>10K+</span><p>Customers</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>24/7</span><p>Support</p></div>
+      </div>
+    </div>
+
+    <div class="hero-visuals">
+      <div class="floating-device main-device">
+        <img src="images/Item 4.jpg" alt="iPhone 15 Pro Max"/>
+        <div class="device-glow"></div>
+      </div>
+      <div class="floating-device side-device-1">
+        <img src="images/MacBook Pro.jpg" alt="MacBook Pro"/>
+      </div>
+      <div class="floating-device side-device-2">
+        <img src="images/Apple AirPods Max - Space Grey.jpg" alt="AirPods Max"/>
+      </div>
+      <div class="floating-device side-device-3">
+        <img src="images/item 10.jpg" alt="Smart Watch"/>
+      </div>
+      <div class="floating-badge badge-1"><i class="fas fa-shield-alt"></i> 100% Genuine</div>
+      <div class="floating-badge badge-2"><i class="fas fa-truck"></i> Same-Day Delivery</div>
+      <div class="floating-badge badge-3"><i class="fas fa-mobile-alt"></i> MTN &amp; Airtel Money</div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-arrow"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span><i class="fas fa-circle"></i> iPhone 15 Pro Max</span>
+      <span><i class="fas fa-circle"></i> Samsung Galaxy S26 Ultra</span>
+      <span><i class="fas fa-circle"></i> MacBook Pro M3</span>
+      <span><i class="fas fa-circle"></i> AirPods Max</span>
+      <span><i class="fas fa-circle"></i> Apple Watch Series 9</span>
+      <span><i class="fas fa-circle"></i> HP ProBook</span>
+      <span><i class="fas fa-circle"></i> Google Pixel 11 Pro</span>
+      <span><i class="fas fa-circle"></i> Beats Studio3</span>
+      <span><i class="fas fa-circle"></i> Tecno Spark 20</span>
+      <span><i class="fas fa-circle"></i> Anker Power Bank</span>
+      <span><i class="fas fa-circle"></i> iPhone 15 Pro Max</span>
+      <span><i class="fas fa-circle"></i> Samsung Galaxy S26 Ultra</span>
+      <span><i class="fas fa-circle"></i> MacBook Pro M3</span>
+      <span><i class="fas fa-circle"></i> AirPods Max</span>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="section categories-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Browse By</div>
+        <h2>Shop by <span class="gradient-text">Category</span></h2>
+        <p>Everything you need in one place, right here in Kampala.</p>
+      </div>
+      <div class="categories-grid">
+        <a href="products.html?cat=phones" class="category-card cat-phones">
+          <div class="cat-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Smartphones</h3>
+          <p>iPhone, Samsung, Tecno &amp; more</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="products.html?cat=laptops" class="category-card cat-laptops">
+          <div class="cat-icon"><i class="fas fa-laptop"></i></div>
+          <h3>Laptops</h3>
+          <p>MacBook, Dell, HP &amp; more</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="products.html?cat=audio" class="category-card cat-audio">
+          <div class="cat-icon"><i class="fas fa-headphones-alt"></i></div>
+          <h3>Audio</h3>
+          <p>Earbuds, headphones, speakers</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="products.html?cat=wearables" class="category-card cat-wearables">
+          <div class="cat-icon"><i class="fas fa-clock"></i></div>
+          <h3>Wearables</h3>
+          <p>Smartwatches &amp; fitness bands</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="products.html?cat=tablets" class="category-card cat-tablets">
+          <div class="cat-icon"><i class="fas fa-tablet-alt"></i></div>
+          <h3>Tablets</h3>
+          <p>iPad, Samsung Tab &amp; more</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="products.html?cat=accessories" class="category-card cat-accessories">
+          <div class="cat-icon"><i class="fas fa-plug"></i></div>
+          <h3>Accessories</h3>
+          <p>Chargers, cases, cables &amp; more</p>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section featured-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Hot Right Now</div>
+        <h2>Featured <span class="gradient-text">Products</span></h2>
+        <p>Handpicked best-sellers loved by Ugandans.</p>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="phones">Phones</button>
+        <button class="filter-tab" data-filter="laptops">Laptops</button>
+        <button class="filter-tab" data-filter="audio">Audio</button>
+        <button class="filter-tab" data-filter="wearables">Wearables</button>
+        <button class="filter-tab" data-filter="accessories">Accessories</button>
+      </div>
+      <div class="products-grid" id="featuredGrid"></div>
+      <div class="center-btn">
+        <a href="products.html" class="btn-primary">View All Products <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="promo-content">
+      <div class="promo-left">
+        <div class="promo-tag"><i class="fas fa-fire"></i> Limited Offer</div>
+        <h2>Up to <span>40% OFF</span><br/>on Selected Phones</h2>
+        <p>Genuine devices at the best prices in Kampala. Fast delivery anywhere in Uganda.</p>
+        <a href="products.html?cat=phones" class="btn-primary">Grab the Deal <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="promo-right">
+        <div class="promo-floating-phone">
+          <img src="images/Item 2.jpg" alt="Samsung Galaxy S26 Ultra"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section why-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Why Choose Us</div>
+        <h2>The Dedonic <span class="gradient-text">Difference</span></h2>
+        <p>We're not just another store — we're Uganda's most trusted tech partner.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-certificate"></i></div>
+          <h3>100% Genuine Products</h3>
+          <p>Every product is sourced from authorized distributors. No fakes, sealed boxes always.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+          <h3>Nationwide Delivery</h3>
+          <p>Same-day in Kampala. Fast shipping to Entebbe, Jinja, Mbarara, Gulu and beyond.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Our tech experts are on WhatsApp and phone round the clock to help you.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-undo-alt"></i></div>
+          <h3>7-Day Returns</h3>
+          <p>Not satisfied? Return within 7 days. No questions asked. Your peace of mind first.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-coins"></i></div>
+          <h3>UGX Pricing</h3>
+          <p>All prices in Uganda Shillings. MTN MoMo, Airtel Money and card accepted.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fas fa-tools"></i></div>
+          <h3>After-Sale Support</h3>
+          <p>Free setup help, warranty processing and repair referrals for all purchases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section class="showcase-section section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Top Picks</div>
+        <h2>Gadgets <span class="gradient-text">People Love</span></h2>
+        <p>Our most popular products right now.</p>
+      </div>
+      <div class="showcase-grid">
+        <div class="showcase-item s-item-1">
+          <img src="images/Item 4.jpg" alt="iPhone 15 Pro Max"/>
+          <div class="showcase-label">iPhone 15 Pro Max</div>
+        </div>
+        <div class="showcase-item s-item-2">
+          <img src="images/MacBook Pro.jpg" alt="MacBook Pro"/>
+          <div class="showcase-label">MacBook Pro M3</div>
+        </div>
+        <div class="showcase-item s-item-3">
+          <img src="images/item 10.jpg" alt="Smart Watch"/>
+          <div class="showcase-label">Smart Watch Pro</div>
+        </div>
+        <div class="showcase-item s-item-4">
+          <img src="images/Apple AirPods Max - Space Grey.jpg" alt="AirPods Max"/>
+          <div class="showcase-label">AirPods Max</div>
+        </div>
+        <div class="showcase-item s-item-5">
+          <img src="images/Item 2.jpg" alt="Samsung S26 Ultra"/>
+          <div class="showcase-label">Galaxy S26 Ultra</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Customer Love</div>
+        <h2>What Uganda <span class="gradient-text">Says</span></h2>
+      </div>
+      <div class="testimonials-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Got my iPhone 15 delivered to Ntinda in 2 hours. Sealed, genuine. Dedonic never disappoints!"</p>
+          <div class="reviewer"><div class="reviewer-avatar">AK</div><div><strong>Aisha Kamau</strong><span>Kampala</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Bought my MacBook Pro here and paid via MTN Mobile Money. Super smooth, genuine product!"</p>
+          <div class="reviewer"><div class="reviewer-avatar">JO</div><div><strong>Joseph Okello</strong><span>Jinja</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+          <p>"Customer service is amazing. They helped me choose between two phones over WhatsApp. Genuine people."</p>
+          <div class="reviewer"><div class="reviewer-avatar">PM</div><div><strong>Priya Mugisha</strong><span>Entebbe</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Ordered Samsung earbuds for my daughter in Mbarara. Arrived next day, perfectly packaged!"</p>
+          <div class="reviewer"><div class="reviewer-avatar">RN</div><div><strong>Ronald Nkurunziza</strong><span>Mbarara</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Been buying from Dedonic for 3 years. Never received a fake item. These guys are the real deal."</p>
+          <div class="reviewer"><div class="reviewer-avatar">DW</div><div><strong>Diana Wangari</strong><span>Kampala</span></div></div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button onclick="scrollTestimonials(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button onclick="scrollTestimonials(1)"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="newsletter-inner">
+      <div class="nl-icon"><i class="fas fa-envelope"></i></div>
+      <h2>Stay Ahead of the Curve</h2>
+      <p>Get the latest deals, new arrivals and exclusive Uganda offers in your inbox.</p>
+      <form class="nl-form" onsubmit="subscribeNewsletter(event)">
+        <input type="email" placeholder="Enter your email address..." required/>
+        <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+      </form>
+      <p class="nl-note"><i class="fas fa-lock"></i> No spam. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+          <span>Dedonic <strong>Gadgets</strong></span>
+        </div>
+        <p>Uganda's most trusted gadget destination. Genuine tech, real prices, delivered to your door.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="cart.html">Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="products.html?cat=phones">Smartphones</a></li>
+          <li><a href="products.html?cat=laptops">Laptops</a></li>
+          <li><a href="products.html?cat=audio">Audio</a></li>
+          <li><a href="products.html?cat=wearables">Wearables</a></li>
+          <li><a href="products.html?cat=accessories">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Find Us</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Kampala Road, Kampala, Uganda</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+256 700 123 456</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>hello@dedo nicgadgets.ug</span></div>
+        <div class="footer-contact-item"><i class="fab fa-whatsapp"></i><span>+256 700 123 456</span></div>
+        <div class="footer-payments">
+          <span>We Accept:</span>
+          <div class="payment-icons">
+            <span class="pay-badge mtn">MTN MoMo</span>
+            <span class="pay-badge airtel">Airtel Money</span>
+            <span class="pay-badge card">VISA / MC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Dedonic Gadgets. All rights reserved. | Kampala, Uganda 🇺🇬</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Warranty Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/256700123456" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
